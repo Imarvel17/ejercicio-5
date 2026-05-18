@@ -1,0 +1,5 @@
+3.    Inspecciona el proyecto en GitHub:
+a.    ¿Cuántas ramas hay?
+b.    ¿Cuál es la rama principal?
+c.    ¿Cuál es la rama más evolucionada, es decir, la que tiene más commits realizados y más recientes?
+La respuesta a estos comentarios ponla en un archivo de texto “respuestas.txt” alojado en la carpeta principal del proyecto.
