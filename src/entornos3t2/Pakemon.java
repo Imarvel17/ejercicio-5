@@ -6,7 +6,8 @@ package entornos3t2;
 
 /**
  *
- * @author PACO
+ * @author Isabel Martín Velasco
+ * 
  */
 public class Pakemon {
 
